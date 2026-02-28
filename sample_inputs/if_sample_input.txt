@@ -1,0 +1,6 @@
+type id ( type id , type id ) {
+  if ( id == num )
+    if ( id == num )
+      return id ;
+  return id ;
+}

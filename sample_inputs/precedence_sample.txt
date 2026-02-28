@@ -1,0 +1,5 @@
+type id ( type id , type id ) {
+  type id = id ( id , num ) ;
+  id = id + id * id ;
+  return id ;
+}
